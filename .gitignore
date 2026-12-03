@@ -1,0 +1,44 @@
+# 构建产物
+build/tmp/
+build/ImmersiveAudio/
+build/app.ico
+build/*.spec
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# 本机评测与盲测输出（含本地路径与个人打分记录）
+tools/out/
+results/
+*.wav.tmp
+
+# 测试音频二进制（可通过 tools/make_testtracks.py 自动下载生成）
+testaudio/*.wav
+testaudio/*.mp3
+testaudio/*.flac
+testaudio/_dl/
+
+# 第三方闭源虚拟声卡驱动二进制（请从官网下载）
+immersive/vbcable/*.exe
+immersive/vbcable/*.sys
+immersive/vbcable/*.cat
+immersive/vbcable/*.inf
+immersive/vbcable/*.ico
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+
+# 内部研究草稿与早期前端原型（不纳入正式开源发布树）
+docs/paper/
+docs/BGM优化分析报告.md
+docs/v2.2混响时序与距离感分析.md
+docs/v2.3外部化专项.md
+prototype/

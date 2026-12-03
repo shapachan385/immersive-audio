@@ -1,0 +1,46 @@
+[
+ {
+  "file": "vocal_hello.wav",
+  "title": "Hello",
+  "artist": "Hasenchat",
+  "license": "CC-BY-SA 3.0（署名-相同方式共享）",
+  "source": "https://archive.org/details/jamendo-116895",
+  "note": "Instrumental track (album title Female Vocal 4 does not match actual content)"
+ },
+ {
+  "file": "vocal_lovewill.wav",
+  "title": "Love will Survive",
+  "artist": "Hasenchat",
+  "license": "CC-BY-SA 3.0（署名-相同方式共享）",
+  "source": "https://archive.org/details/jamendo-116895",
+  "note": "Instrumental track (album title Female Vocal 4 does not match actual content)"
+ },
+ {
+  "file": "vocal_ballade.wav",
+  "title": "Ballade d'automne",
+  "artist": "soochrys",
+  "license": "CC-BY（署名）",
+  "source": "https://archive.org/details/ballade-dautomne"
+ },
+ {
+  "file": "vocal_bluenotes.wav",
+  "title": "Blue Notes in Sky",
+  "artist": "soochrys",
+  "license": "CC-BY（署名）",
+  "source": "https://archive.org/details/blue-notes-in-sky"
+ },
+ {
+  "file": "classical_orch.wav",
+  "title": "Peer Gynt: In the Hall of the Mountain King",
+  "artist": "Edvard Grieg（Musopen 录音）",
+  "license": "公有领域（录音 Musopen）",
+  "source": "https://archive.org/details/MusopenCollectionAsFlac"
+ },
+ {
+  "file": "classical_aria.wav",
+  "title": "Goldberg Variations BWV.988 - Aria",
+  "artist": "J. S. Bach（Musopen 录音）",
+  "license": "公有领域（录音 Musopen）",
+  "source": "https://archive.org/details/MusopenCollectionAsFlac"
+ }
+]
